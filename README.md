@@ -5,6 +5,8 @@
 ![Matplotlib](https://img.shields.io/badge/Matplotlib-3.7%2B-orange)
 ![Streamlit](https://img.shields.io/badge/Streamlit-1.30%2B-red)
 
+### Group 14: Rodnee Glen Martin, Renier Apal, Earl Lenser Bolansoy
+
 A from-scratch **Naive Bayes** classification model that predicts whether a person's lifestyle is **Healthy** or **Unhealthy** based on five everyday factors:
 
 | Factor | Possible Values |
@@ -174,14 +176,6 @@ The Streamlit app provides:
 - **Naive independence assumption:** The model treats each factor independently — it combines their probabilities but does not model interactions between factors (e.g., poor sleep *and* poor diet together may be worse than the sum of their parts).
 - **Small dataset limitation:** With only 18 survey responses, some factor combinations have zero or near-zero counts. Laplace smoothing is applied in the interactive app to handle unseen combinations.
 - **Deterministic intuition:** Despite the small sample, the model captures sensible patterns — unhealthy diets, poor sleep, and high stress all push the prediction toward Unhealthy.
-
----
-
-## Authors
-
-- **Rodnee Glen Martin**
-- **Renier Apal**
-- **Earl Lenser Bolansoy**
 
 ---
 
